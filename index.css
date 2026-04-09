@@ -1,0 +1,124 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+.content {
+    padding: 20px;
+}
+
+/* Navigation Bar */
+
+.navBar {
+    background-color: #ffffff;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.navLogo {
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+}
+
+/* Button Styles */
+#addTaskBtn{
+    border: 1px solid #28a745;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+
+.actionButtons {
+    display: inline-block;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.actionButtons img{
+    position: fixed;
+    right:  30px;
+    cursor: pointer;
+}
+
+#removeTaskBtn{
+    border: 1px solid #dc3545;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+
+#editTaskBtn{
+    border: 1px solid #ffc107;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+
+
+#markDoneBtn{
+    border: 1px solid #007bff;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+
+/* Task Status Styles */
+
+#done {
+    background-color: #28a746b9;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+#pending {
+    background-color: rgba(255, 255, 0, 0.826);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+#almostDue {
+    color: #ff6a00;
+}
+
+#due {
+    color: red;
+}
+
+#doneDue {
+    color: green;
+}
+
+/* Table Styles */
+    tr:nth-child(even) {
+        background-color: rgb(226, 224, 224);
+    }
+
+
+/* Form Styles */
+input, select {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+}
+
+/* Footer */
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+}
